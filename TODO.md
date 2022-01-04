@@ -1,0 +1,45 @@
+* [x] Registrierung
+  * [x] WMS
+  * [x] wfs
+  * [x] csw (backend)
+  * [ ] csw (frontend)
+  
+* [ ] jsonapi
+  * [x] wms
+  * [x] layer
+  * [x] wfs
+  * [x] featuretype
+  * [x] csw
+  * [x] dataset
+
+### P1
+* [ ] MapContext
+  * [ ] UI
+    * [ ] search by dataset
+    * [ ] search by wms/layer
+    * [ ] drag-n-drop gefundene layer
+
+  * [ ] Backend
+    * [x] jsonapi crud
+    * [ ] owscontext serialize
+    * [ ] owscontext parse
+
+* [ ] Security-Proxy
+  * [ ] UI
+  * [ ] Backend
+
+### P2
+* [ ] Monitoring
+  * [ ] UI
+  * [ ] Backend
+* [ ] Validation
+  * [ ] UI
+  * [ ] Backend
+* [ ] Harvesting
+  * [ ] UI
+  * [ ] Backend
+
+### P3
+* [ ] Nutzer/Gruppenverwaltung
+  * [ ] UI
+  * [ ] Backend
