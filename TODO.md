@@ -24,7 +24,7 @@
     * [ ] owscontext serialize
     * [ ] owscontext parse
 
-* [ ] Security-Proxy
+* [ ] Securitymanager
   * [ ] UI
   * [ ] Backend
 
