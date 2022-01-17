@@ -28,7 +28,7 @@
   * [ ] UI
   * [ ] Backend
     * [x] jsonapi crud wms configuration
-    * [ ] jsonapi crud wfs configuration
+    * [x] jsonapi crud wfs configuration
     * [ ] wms proxy 
       * [x] GetMap
       * [ ] GetFeatureInfo
