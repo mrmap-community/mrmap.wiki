@@ -24,9 +24,17 @@
     * [ ] owscontext serialize
     * [ ] owscontext parse
 
-* [ ] Securitymanager
+* [ ] Ows Proxy
   * [ ] UI
   * [ ] Backend
+    * [x] jsonapi crud wms configuration
+    * [ ] jsonapi crud wfs configuration
+    * [ ] wms proxy 
+      * [x] GetMap
+      * [ ] GetFeatureInfo
+    * [ ] wfs proxy
+      * [ ] GetFeature
+      * [ ] Transaction
 
 ### P2
 * [ ] Monitoring
