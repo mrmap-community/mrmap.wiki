@@ -40,6 +40,8 @@
 * [ ] Monitoring
   * [ ] UI
   * [ ] Backend
+    * [x] WMS
+    * [ ] WFS
 * [ ] Validation
   * [ ] UI
   * [ ] Backend
