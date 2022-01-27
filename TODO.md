@@ -50,6 +50,10 @@
   * [ ] Backend
 
 ### P3
+* [ ] Updateprozess
+  * [ ] UI
+  * [ ] Backend
 * [ ] Nutzer/Gruppenverwaltung
   * [ ] UI
   * [ ] Backend
+* [ ] UI generic Model editing
