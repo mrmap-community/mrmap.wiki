@@ -47,7 +47,7 @@
   * [ ] Backend
 * [ ] Harvesting
   * [ ] UI
-  * [ ] Backend
+  * [x] Backend
 
 ### P3
 * [ ] Updateprozess
