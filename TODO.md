@@ -2,7 +2,7 @@
   * [x] WMS
   * [x] wfs
   * [x] csw (backend)
-  * [ ] csw (frontend)
+  * [x] csw (frontend)
   
 * [ ] jsonapi
   * [x] wms
