@@ -21,7 +21,7 @@
 
   * [ ] Backend
     * [x] jsonapi crud
-    * [ ] owscontext serialize
+    * [x] owscontext serialize
     * [ ] owscontext parse
 
 * [ ] Ows Proxy
@@ -56,4 +56,4 @@
 * [ ] Nutzer/Gruppenverwaltung
   * [ ] UI
   * [ ] Backend
-* [ ] UI generic Model editing
+* [x] UI generic Model editing
